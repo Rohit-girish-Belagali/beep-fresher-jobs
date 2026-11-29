@@ -16,7 +16,7 @@
  },
  "greenhouse/databricks": {
   "total": 889,
-  "india": 59,
+  "india": 58,
   "fresher_candidates": 3
  },
  "greenhouse/zscaler": {
@@ -30,7 +30,7 @@
   "fresher_candidates": 14
  },
  "greenhouse/elastic": {
-  "total": 369,
+  "total": 376,
   "india": 16,
   "fresher_candidates": 4
  },
@@ -75,7 +75,7 @@
   "fresher_candidates": 5
  },
  "greenhouse/coinbase": {
-  "total": 256,
+  "total": 257,
   "india": 10,
   "fresher_candidates": 2
  },
@@ -105,7 +105,7 @@
   "fresher_candidates": 0
  },
  "greenhouse/samsara": {
-  "total": 294,
+  "total": 316,
   "india": 5,
   "fresher_candidates": 1
  },
@@ -182,7 +182,7 @@
  "smartrecruiters/BoschGroup": {
   "total": 600,
   "india": 526,
-  "fresher_candidates": 104
+  "fresher_candidates": 103
  },
  "smartrecruiters/ServiceNow": {
   "total": 75,
@@ -200,9 +200,9 @@
   "fresher_candidates": 1
  },
  "smartrecruiters/NielsenIQ": {
-  "total": 81,
-  "india": 79,
-  "fresher_candidates": 29
+  "total": 77,
+  "india": 75,
+  "fresher_candidates": 27
  },
  "smartrecruiters/AbbVie": {
   "total": 43,
