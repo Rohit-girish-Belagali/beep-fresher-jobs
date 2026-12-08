@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T08:49:28Z",
-  "count": 148,
-  "fetched": 491,
-  "after_dedupe": 385,
+  "updated_at": "2026-12-08T11:10:46Z",
+  "count": 143,
+  "fetched": 486,
+  "after_dedupe": 382,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -14,6 +14,22 @@
   }
  },
  "jobs": [
+  {
+   "id": "15dca44bab929e5d",
+   "title": "Process Associate ( CA OR Semi Qualified)",
+   "company": "Bosch",
+   "location": "bangalore, IN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000158466524",
+   "source": "smartrecruiters",
+   "role": "Finance & Accounting",
+   "city": "Bengaluru",
+   "job_type": "Full-time (fresher / 0-1 yr)",
+   "min_years": 0,
+   "confidence": 0.85,
+   "posted_at": "2026-10-29T09:20:43.875Z",
+   "first_seen": "2026-12-08T11:10:46Z",
+   "snippet": "Bosch Global Software Technologies Private Limited \u00a0is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest s"
+  },
   {
    "id": "aaa8f93d77ded32d",
    "title": "Account Development Representative",
@@ -607,22 +623,6 @@
    "snippet": "Inside Sales Associate\n JD Apna- Transforming Careers Through Technology Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recog"
   },
   {
-   "id": "18c3091d9c73f24b",
-   "title": "KYC Representative (APAC)",
-   "company": "Payoneer",
-   "location": "Bangalore, India",
-   "url": "https://www.payoneer.com/careers/position/7929712/?gh_jid=7929712",
-   "source": "greenhouse",
-   "role": "Operations & Supply Chain",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 2,
-   "confidence": 0.85,
-   "posted_at": "2026-05-15T05:39:19-04:00",
-   "first_seen": "2026-11-17T13:40:49Z",
-   "snippet": "About Payoneer \n Founded in 2005, Payoneer is the global financial platform that removes friction from doing business across borders, with a mission to connect the world\u2019s underserved businesses to a rising global economy. We\u2019re a community with over 2,500 colleagues all over the"
-  },
-  {
    "id": "2095cb0193f135cb",
    "title": "Associate - Account Management",
    "company": "Sutherland",
@@ -959,22 +959,6 @@
    "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers"
   },
   {
-   "id": "51d22d25df0a8144",
-   "title": "long form content writer/editor",
-   "company": "CRED",
-   "location": "bengaluru",
-   "url": "https://jobs.lever.co/cred/84aa0489-b7e1-4670-bfa9-7a9654197cc3",
-   "source": "lever",
-   "role": "Content & Writing",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": null,
-   "confidence": 0.7,
-   "posted_at": "2026-08-18T13:26:28.196000",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "what is CRED? \n CRED is an exclusive community for india\u2019s most trustworthy and creditworthy individuals, where the members are rewarded for good financial behavior.\u00a0\n CRED was born out of a need to bring back the focus on a long lost virtue, one of trust, the idea being to creat"
-  },
-  {
    "id": "816ce6392edec1f7",
    "title": "DevSecOps Engineer II",
    "company": "Zeta",
@@ -1117,38 +1101,6 @@
    "posted_at": "2026-10-21T10:53:22.730Z",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "\u201cThe Bosch Group is a globally recognized provider of technology and services, excelling in Automotive Technology, Industrial Technology, Consumer Goods, Energy, and Building Technology. With a strong presence in India, the Group operates through nine companies and boasts an impr"
-  },
-  {
-   "id": "6b1d83b1e43b351a",
-   "title": "Visualization Analyst",
-   "company": "NielsenIQ",
-   "location": "Chennai, IN",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000161764785",
-   "source": "smartrecruiters",
-   "role": "Content & Writing",
-   "city": "Chennai",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 2,
-   "confidence": 0.7,
-   "posted_at": "2026-11-16T10:06:19.249Z",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "Job Summary \n We are seeking a creative and detail-oriented Visualization Analyst\u00a0 to design compelling, professional presentations that communicate ideas clearly, align with our NIQ brand identity, and influence audiences. You will collaborate with internal teams to support stra"
-  },
-  {
-   "id": "06be54292c243093",
-   "title": "Cartographer",
-   "company": "NielsenIQ",
-   "location": "Vadodara, IN",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000159370550",
-   "source": "smartrecruiters",
-   "role": "Other",
-   "city": "Other India",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": null,
-   "confidence": 0.6,
-   "posted_at": "2026-11-03T12:18:21.063Z",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "Accountable for flawless execution of Carto activities, including non-BAU validations (RRES/Adhoc projects) and data collection queries, ensuring accurate and actionable information.\n Improve harmonization and enable better engagement between GDA, GO, and Data Science teams durin"
   },
   {
    "id": "663fd1b60e405db3",
@@ -1677,38 +1629,6 @@
    "posted_at": "2026-08-21T13:36:26.910000",
    "first_seen": "2026-11-15T19:40:51Z",
    "snippet": "About Mindtickle\u00a0\nMindtickle is the leading AI-powered revenue enablement platform, helping sales teams learn faster, practice smarter, and perform at their best. We bring together onboarding, training, coaching, content, digital sales rooms, conversation intelligence, and AI rol"
-  },
-  {
-   "id": "0d724145d5e0b347",
-   "title": "Data Scientist - Evaluations, Chanakya",
-   "company": "Sarvam AI",
-   "location": "Bengaluru",
-   "url": "https://jobs.ashbyhq.com/sarvam/7c42207a-bb56-413c-839f-9ad692df840e",
-   "source": "ashby",
-   "role": "Data & Analytics",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.7,
-   "posted_at": "2026-04-17T11:56:48.684+00:00",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "About Sarvam\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works w"
-  },
-  {
-   "id": "1fc8646f5448aa71",
-   "title": "Embedded Data Scientist, Chanakya",
-   "company": "Sarvam AI",
-   "location": "Delhi",
-   "url": "https://jobs.ashbyhq.com/sarvam/dc047f4f-97be-4bb3-a9f1-cebbfc4de3e6",
-   "source": "ashby",
-   "role": "Data & Analytics",
-   "city": "Delhi NCR",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.7,
-   "posted_at": "2026-04-17T11:59:15.600+00:00",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "About Sarvam\nSarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works w"
   },
   {
    "id": "8db1c4ee3e64f23e",
