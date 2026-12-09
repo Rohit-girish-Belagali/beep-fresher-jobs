@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-08T11:10:46Z",
-  "count": 143,
-  "fetched": 486,
-  "after_dedupe": 382,
+  "updated_at": "2026-12-09T11:53:12Z",
+  "count": 136,
+  "fetched": 480,
+  "after_dedupe": 383,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -14,6 +14,22 @@
   }
  },
  "jobs": [
+  {
+   "id": "d3e5af87ec77e80a",
+   "title": "Account Development Representative",
+   "company": "MongoDB",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
+   "source": "greenhouse",
+   "role": "Sales & Business Development",
+   "city": "Bengaluru",
+   "job_type": "Full-time (fresher / 0-1 yr)",
+   "min_years": 0,
+   "confidence": 0.9,
+   "posted_at": "2026-07-22T09:12:25-04:00",
+   "first_seen": "2026-12-09T11:53:12Z",
+   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
+  },
   {
    "id": "15dca44bab929e5d",
    "title": "Process Associate ( CA OR Semi Qualified)",
@@ -29,38 +45,6 @@
    "posted_at": "2026-10-29T09:20:43.875Z",
    "first_seen": "2026-12-08T11:10:46Z",
    "snippet": "Bosch Global Software Technologies Private Limited \u00a0is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest s"
-  },
-  {
-   "id": "aaa8f93d77ded32d",
-   "title": "Account Development Representative",
-   "company": "MongoDB",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
-   "source": "greenhouse",
-   "role": "Sales & Business Development",
-   "city": "Delhi NCR",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.9,
-   "posted_at": "2026-07-27T07:46:53-04:00",
-   "first_seen": "2026-12-07T08:49:28Z",
-   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
-  },
-  {
-   "id": "4850268e4207de63",
-   "title": "Sales Development Representative",
-   "company": "Datadog",
-   "location": "Bangalore, India",
-   "url": "https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575",
-   "source": "greenhouse",
-   "role": "Sales & Business Development",
-   "city": "Bengaluru",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.9,
-   "posted_at": "2026-01-13T20:57:45-05:00",
-   "first_seen": "2026-12-05T08:17:28Z",
-   "snippet": "As a Sales Development Representative (SDR), you will prospect, qualify, and generate customer leads to assist in Datadog\u2019s overall business growth segment. By partnering with internal stakeholders, you will help IT and Technology innovators across markets recognize Datadog\u2019s imp"
   },
   {
    "id": "0327a195f1ba4224",
@@ -623,22 +607,6 @@
    "snippet": "Inside Sales Associate\n JD Apna- Transforming Careers Through Technology Since 2019, apna has connected over 60 million jobseekers with more than 250,000 enterprises and small businesses across India. Founded by Nirmit Parikh, a Stanford graduate and serial entrepreneur who recog"
   },
   {
-   "id": "2095cb0193f135cb",
-   "title": "Associate - Account Management",
-   "company": "Sutherland",
-   "location": "Kochi, KL, India, IN",
-   "url": "https://jobs.smartrecruiters.com/Sutherland/744000156397698",
-   "source": "smartrecruiters",
-   "role": "Customer Support / Success",
-   "city": "Other India",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.6,
-   "posted_at": "2026-10-19T18:24:55.997Z",
-   "first_seen": "2026-11-17T13:40:49Z",
-   "snippet": "Artificial Intelligence. Automation. Cloud engineering. Advanced analytics. For business leaders, these are key factors of success. For us, they\u2019re our core expertise.\nWe work with iconic brands worldwide. We bring them a unique value proposition through market-leading technology"
-  },
-  {
    "id": "4bb5a5aa03a089bf",
    "title": "Campus Associates - FY'27 - Hyderabad / Bengaluru",
    "company": "Sutherland",
@@ -765,22 +733,6 @@
    "posted_at": "2026-10-12T11:34:52.102Z",
    "first_seen": "2026-11-17T12:13:07Z",
    "snippet": "Unlock Your Potential: A Rewarding Career with Bosch Rexroth India \n Bosch Group is more than 139 years old organization, head quartered in Germany, active across diverse sectors including Automotive, Industrial, Consumer Goods, and Energy & Building Technology.\n Bosch in India i"
-  },
-  {
-   "id": "a143f4ee943fb3cc",
-   "title": "Automotive Aftermarket Diagnostic Specialist, BAN",
-   "company": "Bosch",
-   "location": "hosur road bangalore, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154652399",
-   "source": "smartrecruiters",
-   "role": "Hardware / Electrical / Mechanical",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 2,
-   "confidence": 0.6,
-   "posted_at": "2026-10-09T11:32:56.910Z",
-   "first_seen": "2026-11-17T12:13:07Z",
-   "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
   },
   {
    "id": "0487e2a71ff95da4",
@@ -947,14 +899,14 @@
    "title": "ServiceNow Platform Support",
    "company": "Pure Storage",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
    "source": "greenhouse",
    "role": "Security / IT / DevOps",
    "city": "Bengaluru",
    "job_type": "Full-time (1-2 yrs)",
    "min_years": null,
    "confidence": 0.6,
-   "posted_at": "2026-11-03T23:38:36-05:00",
+   "posted_at": "2026-11-03T23:38:21-05:00",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers"
   },
@@ -1085,22 +1037,6 @@
    "posted_at": "2026-10-26T09:26:58.644Z",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
-  },
-  {
-   "id": "7637e25793f5fe2a",
-   "title": "In_Bosch Rexroth India_Sales Engineer/Astt. Manager_Pune",
-   "company": "Bosch",
-   "location": "Pune, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000156770949",
-   "source": "smartrecruiters",
-   "role": "Sales & Business Development",
-   "city": "Pune",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": null,
-   "confidence": 0.7,
-   "posted_at": "2026-10-21T10:53:22.730Z",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "\u201cThe Bosch Group is a globally recognized provider of technology and services, excelling in Automotive Technology, Industrial Technology, Consumer Goods, Energy, and Building Technology. With a strong presence in India, the Group operates through nine companies and boasts an impr"
   },
   {
    "id": "663fd1b60e405db3",
@@ -1407,22 +1343,6 @@
    "snippet": "Netradyne harnesses the power of Computer Vision and Edge Computing to revolutionize the modern-day transportation ecosystem. We are a leader in fleet safety solutions. With growth exceeding 4x year over year, our solution is quickly being recognized as a significant disruptive t"
   },
   {
-   "id": "3ea28f0bbb8040a3",
-   "title": "Technical Implementation Consultant",
-   "company": "OneTrust",
-   "location": "Bengaluru, India",
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8282516",
-   "source": "greenhouse",
-   "role": "Security / IT / DevOps",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.6,
-   "posted_at": "2026-10-22T05:10:02-04:00",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "Strength in Trust\u00a0\n OneTrust\u2019s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn\u2019t slow teams down\u2014it should accelerate what\u2019s possible. This led us to develop the first technology platform for responsible"
-  },
-  {
    "id": "4bafe746fce3c82f",
    "title": "Support Associate (Pune)",
    "company": "Agoda",
@@ -1487,22 +1407,6 @@
    "snippet": "Strength in Trust\u00a0\n OneTrust\u2019s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn\u2019t slow teams down\u2014it should accelerate what\u2019s possible. This led us to develop the first technology platform for responsible"
   },
   {
-   "id": "f75d9936eede79d0",
-   "title": "Business Support Analyst (LMS Admin)",
-   "company": "Zscaler",
-   "location": "Bangalore, IND",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5261002007",
-   "source": "greenhouse",
-   "role": "Other",
-   "city": "Bengaluru",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.6,
-   "posted_at": "2026-10-16T11:27:41-04:00",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applicatio"
-  },
-  {
    "id": "f16b6f05a14002cf",
    "title": "Product Management Intern",
    "company": "Rubrik",
@@ -1565,22 +1469,6 @@
    "posted_at": "2026-02-16T12:43:45-05:00",
    "first_seen": "2026-11-15T19:40:51Z",
    "snippet": "About Groww: \n We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer obsession is in our DNA. Every product, ev"
-  },
-  {
-   "id": "68a54aafda705540",
-   "title": "Phone Number specialist 1",
-   "company": "Twilio",
-   "location": "Remote - India",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8334053",
-   "source": "greenhouse",
-   "role": "Customer Support / Success",
-   "city": "Remote (India)",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.8,
-   "posted_at": "2026-11-05T10:01:06-05:00",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "Who we are\u00a0 \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to \u00a0hundreds of thousands of businesses\u00a0 and empower millions of developers worldwide to craft personalized customer experiences.\n Our dedicatio"
   },
   {
    "id": "5f1cf60cfcf46f25",
