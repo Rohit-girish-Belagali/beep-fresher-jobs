@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-10T14:47:17Z",
-  "count": 133,
-  "fetched": 477,
-  "after_dedupe": 380,
+  "updated_at": "2026-12-11T15:38:23Z",
+  "count": 130,
+  "fetched": 476,
+  "after_dedupe": 374,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -31,22 +31,6 @@
    "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
   },
   {
-   "id": "0948bed9986f2aaa",
-   "title": "Product Data & Change Management specialist (Power tools)",
-   "company": "Bosch",
-   "location": "hosur road bangalore, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166428059",
-   "source": "smartrecruiters",
-   "role": "Operations & Supply Chain",
-   "city": "Bengaluru",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": null,
-   "confidence": 0.6,
-   "posted_at": "2026-12-10T11:42:14.917Z",
-   "first_seen": "2026-12-10T14:47:17Z",
-   "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
-  },
-  {
    "id": "15dca44bab929e5d",
    "title": "Process Associate ( CA OR Semi Qualified)",
    "company": "Bosch",
@@ -61,22 +45,6 @@
    "posted_at": "2026-10-29T09:20:43.875Z",
    "first_seen": "2026-12-08T11:10:46Z",
    "snippet": "Bosch Global Software Technologies Private Limited \u00a0is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest s"
-  },
-  {
-   "id": "0327a195f1ba4224",
-   "title": "Associate Customer Success Manager, APAC",
-   "company": "Okta",
-   "location": "Bengaluru, India",
-   "url": "https://www.okta.com/company/careers/opportunity/8352082?gh_jid=8352082",
-   "source": "greenhouse",
-   "role": "Customer Support / Success",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.75,
-   "posted_at": "2026-11-16T02:25:17-05:00",
-   "first_seen": "2026-12-02T21:55:58Z",
-   "snippet": "Secure Every Identity, from AI to Human\n Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challen"
   },
   {
    "id": "54c548081e636175",
@@ -237,22 +205,6 @@
    "posted_at": "2026-08-03T07:49:52.912000",
    "first_seen": "2026-11-24T10:19:45Z",
    "snippet": "About Us:\u00a0\nPaytm is India's leading financial services company that offers full-stack payments & financial solutions to consumers, offline merchants, and online platforms. The company is on a mission to bring half a billion Indians into the mainstream economy through payments, co"
-  },
-  {
-   "id": "e4d785dd6cd1f888",
-   "title": "CST - Executive/Associate - Paytm Travel (Flights)",
-   "company": "Paytm",
-   "location": "Bengaluru, Karnataka",
-   "url": "https://jobs.lever.co/paytm/74ce5d90-26b5-41b5-81dc-2ba5b862da60",
-   "source": "lever",
-   "role": "Customer Support / Success",
-   "city": "Bengaluru",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": null,
-   "confidence": 0.7,
-   "posted_at": "2026-04-21T08:05:56.287000",
-   "first_seen": "2026-11-24T10:19:45Z",
-   "snippet": "About Us: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. \nPaytm\u2019s mission is to serve half a billion Indi"
   },
   {
    "id": "dd0258ee9720240f",
