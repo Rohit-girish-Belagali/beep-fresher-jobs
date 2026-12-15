@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-14T14:46:09Z",
+  "updated_at": "2026-12-15T19:47:38Z",
   "count": 118,
-  "fetched": 463,
-  "after_dedupe": 363,
+  "fetched": 472,
+  "after_dedupe": 369,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -15,19 +15,19 @@
  },
  "jobs": [
   {
-   "id": "d3e5af87ec77e80a",
+   "id": "aaa8f93d77ded32d",
    "title": "Account Development Representative",
    "company": "MongoDB",
-   "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
    "source": "greenhouse",
    "role": "Sales & Business Development",
-   "city": "Bengaluru",
+   "city": "Delhi NCR",
    "job_type": "Full-time (fresher / 0-1 yr)",
    "min_years": 0,
    "confidence": 0.9,
-   "posted_at": "2026-07-22T09:12:25-04:00",
-   "first_seen": "2026-12-14T14:46:09Z",
+   "posted_at": "2026-07-27T07:46:53-04:00",
+   "first_seen": "2026-12-15T19:47:38Z",
    "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
   },
   {
@@ -675,14 +675,14 @@
    "title": "eData Governance",
    "company": "NielsenIQ",
    "location": "Vadodara, IN",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164722809",
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000167102369",
    "source": "smartrecruiters",
    "role": "Operations & Supply Chain",
    "city": "Other India",
    "job_type": "Full-time (1-2 yrs)",
    "min_years": 1,
    "confidence": 0.5,
-   "posted_at": "2026-12-02T05:12:51.958Z",
+   "posted_at": "2026-12-15T08:16:58.922Z",
    "first_seen": "2026-11-17T12:13:07Z",
    "snippet": "This role covers the activities post inputs are received from the source - retailers/vendors. Primary focus is to be the bridge between the Supplier Engagement team and other Ops pillars. System change surveys, BAU query resolution, MSD tickets tracking and closure, KPIs reportin"
   },
