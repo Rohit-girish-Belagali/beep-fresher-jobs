@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T19:47:38Z",
-  "count": 118,
-  "fetched": 472,
-  "after_dedupe": 369,
+  "updated_at": "2026-12-16T11:53:47Z",
+  "count": 116,
+  "fetched": 470,
+  "after_dedupe": 370,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -909,22 +909,6 @@
    "posted_at": "2026-10-29T17:40:53.379Z",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "In India, Bosch is a leading supplier of technology and services in the areas of Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. Additionally, Bosch has in India the largest development center outside Germany, for end to end engineer"
-  },
-  {
-   "id": "86ed9b9375683a9a",
-   "title": "CSR Associate - Impact, Monitoring & Evaluation",
-   "company": "Bosch",
-   "location": "bengaluru, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157755948",
-   "source": "smartrecruiters",
-   "role": "Other",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": null,
-   "confidence": 0.5,
-   "posted_at": "2026-10-26T09:26:58.644Z",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
   },
   {
    "id": "17e8081b9b51ecfd",
@@ -1853,22 +1837,6 @@
    "posted_at": "2025-07-14",
    "first_seen": "2026-11-15T19:40:51Z",
    "snippet": "About the Role:\n We\u2019re looking for a skilled and service-oriented L1 EUC Engineer to join our EUC team and provide support for end-user computing environments. In this role, you will be responsible for ensuring smooth day-to-day IT operations by supporting end-user devices, resol"
-  },
-  {
-   "id": "103979a54acad02a",
-   "title": "Talent Acquisition Associate - Arctic Engine",
-   "company": "apna",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://apply.workable.com/j/243972F419",
-   "source": "workable",
-   "role": "HR & Recruiting",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 2,
-   "confidence": 0.85,
-   "posted_at": "2026-07-14",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "About Arctic Engine:\n Arctic Engines is an enterprise-grade Al human data operations company specializing in high-quality training data, RLHF, and human feedback pipelines for frontier Al models. We are part of the Apna Group, one of India's fastest-growing unicorns, backed by ma"
   },
   {
    "id": "5a70067ebebd86a3",
