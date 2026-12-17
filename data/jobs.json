@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T11:53:47Z",
-  "count": 116,
-  "fetched": 470,
-  "after_dedupe": 370,
+  "updated_at": "2026-12-17T06:26:15Z",
+  "count": 115,
+  "fetched": 464,
+  "after_dedupe": 364,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -15,19 +15,19 @@
  },
  "jobs": [
   {
-   "id": "aaa8f93d77ded32d",
+   "id": "d3e5af87ec77e80a",
    "title": "Account Development Representative",
    "company": "MongoDB",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
    "source": "greenhouse",
    "role": "Sales & Business Development",
-   "city": "Delhi NCR",
+   "city": "Bengaluru",
    "job_type": "Full-time (fresher / 0-1 yr)",
    "min_years": 0,
    "confidence": 0.9,
-   "posted_at": "2026-07-27T07:46:53-04:00",
-   "first_seen": "2026-12-15T19:47:38Z",
+   "posted_at": "2026-07-22T09:12:25-04:00",
+   "first_seen": "2026-12-17T06:26:15Z",
    "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
   },
   {
@@ -655,22 +655,6 @@
    "snippet": "Unlock Your Potential: A Rewarding Career with Bosch Rexroth India \n Bosch Group is more than 139 years old organization, head quartered in Germany, active across diverse sectors including Automotive, Industrial, Consumer Goods, and Energy & Building Technology.\n Bosch in India i"
   },
   {
-   "id": "0487e2a71ff95da4",
-   "title": "MS_EMT2-VM_VSCODE_Developer",
-   "company": "Bosch",
-   "location": "bangalore, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153372868",
-   "source": "smartrecruiters",
-   "role": "Software Engineering",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.6,
-   "posted_at": "2026-10-04T13:03:35.609Z",
-   "first_seen": "2026-11-17T12:13:07Z",
-   "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
-  },
-  {
    "id": "13e59370b99867af",
    "title": "eData Governance",
    "company": "NielsenIQ",
@@ -787,14 +771,14 @@
    "title": "ServiceNow Platform Support",
    "company": "Pure Storage",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
    "source": "greenhouse",
    "role": "Security / IT / DevOps",
    "city": "Bengaluru",
    "job_type": "Full-time (1-2 yrs)",
    "min_years": null,
    "confidence": 0.6,
-   "posted_at": "2026-11-03T23:38:21-05:00",
+   "posted_at": "2026-11-03T23:38:36-05:00",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers"
   },
