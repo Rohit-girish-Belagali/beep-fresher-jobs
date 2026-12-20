@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-19T05:38:55Z",
+  "updated_at": "2026-12-20T05:31:02Z",
   "count": 94,
   "fetched": 433,
   "after_dedupe": 350,
@@ -14,6 +14,22 @@
   }
  },
  "jobs": [
+  {
+   "id": "aaa8f93d77ded32d",
+   "title": "Account Development Representative",
+   "company": "MongoDB",
+   "location": "Gurugram",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
+   "source": "greenhouse",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR",
+   "job_type": "Full-time (fresher / 0-1 yr)",
+   "min_years": 0,
+   "confidence": 0.9,
+   "posted_at": "2026-07-27T07:46:53-04:00",
+   "first_seen": "2026-12-20T05:31:02Z",
+   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
+  },
   {
    "id": "8c3f2c630f78b148",
    "title": "Software Engineer (CPD) - Winter Intern",
@@ -29,22 +45,6 @@
    "posted_at": "2026-09-06T08:47:22-04:00",
    "first_seen": "2026-12-19T05:38:55Z",
    "snippet": "ABOUT THE JOB\n We are looking for a Software Engineer - Intern to join our Continuous Product Development (CPD) team in Bangalore. We believe in giving engineers responsibility, not tasks. Our goal is to motivate and challenge people to do their best work. To do that, we have a v"
-  },
-  {
-   "id": "d3e5af87ec77e80a",
-   "title": "Account Development Representative",
-   "company": "MongoDB",
-   "location": "Bengaluru",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
-   "source": "greenhouse",
-   "role": "Sales & Business Development",
-   "city": "Bengaluru",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.9,
-   "posted_at": "2026-07-22T09:12:25-04:00",
-   "first_seen": "2026-12-17T06:26:15Z",
-   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
   },
   {
    "id": "59d0f89cb76a8255",
@@ -755,14 +755,14 @@
    "title": "ServiceNow Platform Support",
    "company": "Pure Storage",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
    "source": "greenhouse",
    "role": "Security / IT / DevOps",
    "city": "Bengaluru",
    "job_type": "Full-time (1-2 yrs)",
    "min_years": null,
    "confidence": 0.6,
-   "posted_at": "2026-11-03T23:38:21-05:00",
+   "posted_at": "2026-11-03T23:38:36-05:00",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers"
   },
