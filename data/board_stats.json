@@ -1,28 +1,28 @@
 {
  "greenhouse/stripe": {
-  "total": 741,
-  "india": 47,
-  "fresher_candidates": 13
+  "total": 738,
+  "india": 46,
+  "fresher_candidates": 12
  },
  "greenhouse/mongodb": {
-  "total": 455,
+  "total": 453,
   "india": 88,
   "fresher_candidates": 9
  },
  "greenhouse/okta": {
   "total": 331,
-  "india": 94,
+  "india": 95,
   "fresher_candidates": 5
  },
  "greenhouse/databricks": {
   "total": 745,
-  "india": 48,
+  "india": 47,
   "fresher_candidates": 5
  },
  "greenhouse/zscaler": {
-  "total": 344,
-  "india": 80,
-  "fresher_candidates": 10
+  "total": 341,
+  "india": 79,
+  "fresher_candidates": 9
  },
  "greenhouse/rubrik": {
   "total": 240,
@@ -46,7 +46,7 @@
  },
  "greenhouse/toast": {
   "total": 306,
-  "india": 11,
+  "india": 10,
   "fresher_candidates": 1
  },
  "greenhouse/sumologic": {
@@ -80,7 +80,7 @@
   "fresher_candidates": 0
  },
  "greenhouse/airbnb": {
-  "total": 189,
+  "total": 190,
   "india": 7,
   "fresher_candidates": 2
  },
@@ -90,14 +90,14 @@
   "fresher_candidates": 5
  },
  "greenhouse/netskope": {
-  "total": 132,
-  "india": 15,
+  "total": 131,
+  "india": 14,
   "fresher_candidates": 0
  },
  "greenhouse/appsflyer": {
-  "total": 50,
-  "india": 5,
-  "fresher_candidates": 2
+  "total": 46,
+  "india": 2,
+  "fresher_candidates": 1
  },
  "greenhouse/mixpanel": {
   "total": 37,
@@ -105,7 +105,7 @@
   "fresher_candidates": 0
  },
  "greenhouse/samsara": {
-  "total": 312,
+  "total": 308,
   "india": 5,
   "fresher_candidates": 1
  },
@@ -115,18 +115,18 @@
   "fresher_candidates": 1
  },
  "greenhouse/fivetran": {
-  "total": 168,
-  "india": 23,
+  "total": 166,
+  "india": 21,
   "fresher_candidates": 3
  },
  "greenhouse/newrelic": {
-  "total": 41,
-  "india": 9,
+  "total": 39,
+  "india": 7,
   "fresher_candidates": 0
  },
  "greenhouse/inmobi": {
-  "total": 56,
-  "india": 34,
+  "total": 55,
+  "india": 33,
   "fresher_candidates": 1
  },
  "greenhouse/glance": {
@@ -135,27 +135,27 @@
   "fresher_candidates": 1
  },
  "greenhouse/purestorage": {
-  "total": 468,
+  "total": 469,
   "india": 71,
   "fresher_candidates": 9
  },
  "greenhouse/anthropic": {
-  "total": 727,
+  "total": 724,
   "india": 8,
   "fresher_candidates": 1
  },
  "lever/paytm": {
-  "total": 188,
-  "india": 170,
-  "fresher_candidates": 44
+  "total": 189,
+  "india": 171,
+  "fresher_candidates": 45
  },
  "lever/meesho": {
-  "total": 64,
-  "india": 64,
-  "fresher_candidates": 2
+  "total": 63,
+  "india": 63,
+  "fresher_candidates": 1
  },
  "lever/cred": {
-  "total": 14,
+  "total": 16,
   "india": 13,
   "fresher_candidates": 6
  },
@@ -182,7 +182,7 @@
  "smartrecruiters/BoschGroup": {
   "total": 600,
   "india": 531,
-  "fresher_candidates": 101
+  "fresher_candidates": 110
  },
  "smartrecruiters/ServiceNow": {
   "total": 0,
@@ -202,12 +202,12 @@
  "smartrecruiters/NielsenIQ": {
   "total": 75,
   "india": 74,
-  "fresher_candidates": 25
+  "fresher_candidates": 24
  },
  "smartrecruiters/AbbVie": {
-  "total": 33,
-  "india": 27,
-  "fresher_candidates": 9
+  "total": 32,
+  "india": 26,
+  "fresher_candidates": 8
  },
  "workable/apna": {
   "total": 77,
@@ -215,9 +215,9 @@
   "fresher_candidates": 59
  },
  "greenhouse/agoda": {
-  "total": 300,
-  "india": 7,
-  "fresher_candidates": 2
+  "total": 297,
+  "india": 6,
+  "fresher_candidates": 1
  },
  "greenhouse/fastly": {
   "total": 50,
@@ -240,7 +240,7 @@
   "fresher_candidates": 4
  },
  "greenhouse/zoominfo": {
-  "total": 80,
+  "total": 79,
   "india": 12,
   "fresher_candidates": 2
  },
@@ -265,8 +265,8 @@
   "fresher_candidates": 2
  },
  "greenhouse/onetrust": {
-  "total": 109,
-  "india": 25,
+  "total": 107,
+  "india": 23,
   "fresher_candidates": 0
  },
  "greenhouse/singlestore": {
@@ -275,9 +275,9 @@
   "fresher_candidates": 0
  },
  "greenhouse/payoneer": {
-  "total": 97,
-  "india": 32,
-  "fresher_candidates": 7
+  "total": 98,
+  "india": 33,
+  "fresher_candidates": 8
  },
  "greenhouse/smartsheet": {
   "total": 80,
@@ -300,9 +300,9 @@
   "fresher_candidates": 0
  },
  "lever/coupa": {
-  "total": 40,
-  "india": 7,
-  "fresher_candidates": 0
+  "total": 43,
+  "india": 10,
+  "fresher_candidates": 1
  },
  "smartrecruiters/Sutherland": {
   "total": 65,
