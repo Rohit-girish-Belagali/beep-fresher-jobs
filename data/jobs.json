@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-22T06:57:27Z",
-  "count": 94,
-  "fetched": 427,
-  "after_dedupe": 343,
+  "updated_at": "2026-12-23T06:25:54Z",
+  "count": 91,
+  "fetched": 422,
+  "after_dedupe": 340,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -61,22 +61,6 @@
    "posted_at": "2026-09-06T08:47:22-04:00",
    "first_seen": "2026-12-19T05:38:55Z",
    "snippet": "ABOUT THE JOB\n We are looking for a Software Engineer - Intern to join our Continuous Product Development (CPD) team in Bangalore. We believe in giving engineers responsibility, not tasks. Our goal is to motivate and challenge people to do their best work. To do that, we have a v"
-  },
-  {
-   "id": "59d0f89cb76a8255",
-   "title": "GTM Integration Specialist I",
-   "company": "ZoomInfo",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.zoominfo.com/careers?gh_jid=8834178002",
-   "source": "greenhouse",
-   "role": "Customer Support / Success",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.7,
-   "posted_at": "2026-09-29T08:38:19-04:00",
-   "first_seen": "2026-12-14T14:46:09Z",
-   "snippet": "ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You\u2019ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambit"
   },
   {
    "id": "15dca44bab929e5d",
@@ -397,22 +381,6 @@
    "posted_at": "2026-10-20T06:18:18.447000",
    "first_seen": "2026-11-24T10:19:45Z",
    "snippet": "Talent Acquisition Intern - Noida\nNoida, Uttar Pradesh\nHR \u2013 Recruitment /\nIntern /\nOn-site\nLocation: Noida\nDuration: 6 months\nWorking days: 5 days work from office\nAbout Paytm Group: Paytm is India's leading mobile payments and financial services distribution company. Pioneer of "
-  },
-  {
-   "id": "f086ef00ea524a2c",
-   "title": "Talent Acquisition Specialist - IT Recruitment",
-   "company": "Paytm",
-   "location": "Noida, Uttar Pradesh",
-   "url": "https://jobs.lever.co/paytm/b671fa55-dccf-4f1f-acc4-10e78d74c8b4",
-   "source": "lever",
-   "role": "HR & Recruiting",
-   "city": "Delhi NCR",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": null,
-   "confidence": 0.6,
-   "posted_at": "2026-10-06T06:17:04.443000",
-   "first_seen": "2026-11-24T10:19:45Z",
-   "snippet": "About Paytm\nPaytm is India's leading mobile payments and financial services distribution company. Pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce.\nPaytm's mission is to serve half a billion Ind"
   },
   {
    "id": "092119e5a0a7d27f",
@@ -843,22 +811,6 @@
    "min_years": null,
    "confidence": 0.75,
    "posted_at": "2026-11-16T09:50:02.974Z",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
-  },
-  {
-   "id": "8e93f9f0315255cd",
-   "title": "UX Designer/ Java developer",
-   "company": "Bosch",
-   "location": "bengaluru, IN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000159553918",
-   "source": "smartrecruiters",
-   "role": "Software Engineering",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.7,
-   "posted_at": "2026-11-04T06:49:20.650Z",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it\u2019s the largest so"
   },
