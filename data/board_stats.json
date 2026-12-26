@@ -95,7 +95,7 @@
   "fresher_candidates": 0
  },
  "greenhouse/appsflyer": {
-  "total": 42,
+  "total": 41,
   "india": 3,
   "fresher_candidates": 2
  },
@@ -105,12 +105,12 @@
   "fresher_candidates": 0
  },
  "greenhouse/samsara": {
-  "total": 308,
+  "total": 311,
   "india": 6,
   "fresher_candidates": 1
  },
  "greenhouse/roblox": {
-  "total": 255,
+  "total": 254,
   "india": 17,
   "fresher_candidates": 1
  },
@@ -120,7 +120,7 @@
   "fresher_candidates": 2
  },
  "greenhouse/newrelic": {
-  "total": 35,
+  "total": 34,
   "india": 4,
   "fresher_candidates": 0
  },
@@ -135,7 +135,7 @@
   "fresher_candidates": 1
  },
  "greenhouse/purestorage": {
-  "total": 454,
+  "total": 455,
   "india": 63,
   "fresher_candidates": 8
  },
@@ -180,8 +180,8 @@
   "fresher_candidates": 2
  },
  "smartrecruiters/BoschGroup": {
-  "total": 563,
-  "india": 494,
+  "total": 564,
+  "india": 495,
   "fresher_candidates": 96
  },
  "smartrecruiters/ServiceNow": {
