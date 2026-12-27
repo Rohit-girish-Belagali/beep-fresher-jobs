@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-26T06:30:31Z",
-  "count": 93,
-  "fetched": 421,
-  "after_dedupe": 339,
+  "updated_at": "2026-12-27T06:21:09Z",
+  "count": 92,
+  "fetched": 418,
+  "after_dedupe": 337,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -1213,22 +1213,6 @@
    "posted_at": "2026-11-12T04:03:11.248Z",
    "first_seen": "2026-11-15T19:40:51Z",
    "snippet": "Experian is a global data and technology company, powering opportunities for people and businesses around the world. We operate across a range of markets, from financial services to healthcare, automotive, agribusiness, insurance, and many more. Experian invests in people and new"
-  },
-  {
-   "id": "f41dc33547519a0b",
-   "title": "Analyst \u2013 Global Income Tax",
-   "company": "NielsenIQ",
-   "location": "Pune, IN",
-   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000157671759",
-   "source": "smartrecruiters",
-   "role": "Finance & Accounting",
-   "city": "Pune",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 2,
-   "confidence": 0.85,
-   "posted_at": "2026-10-25T13:34:06.397Z",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "About The Role: \n As a Analyst \u2013 Global Income Tax, you will be responsible for supporting and ensuring timely, accurate compliance with direct tax requirements across multiple jurisdictions. This includes managing income tax filings, tax provisioning support, and coordination wi"
   },
   {
    "id": "a603e86f5ff34b5f",
