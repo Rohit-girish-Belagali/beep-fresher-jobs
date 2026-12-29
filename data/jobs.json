@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T07:16:18Z",
-  "count": 92,
-  "fetched": 416,
-  "after_dedupe": 335,
+  "updated_at": "2026-12-29T07:35:25Z",
+  "count": 89,
+  "fetched": 408,
+  "after_dedupe": 324,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -14,6 +14,38 @@
   }
  },
  "jobs": [
+  {
+   "id": "d3e5af87ec77e80a",
+   "title": "Account Development Representative",
+   "company": "MongoDB",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
+   "source": "greenhouse",
+   "role": "Sales & Business Development",
+   "city": "Bengaluru",
+   "job_type": "Full-time (fresher / 0-1 yr)",
+   "min_years": 0,
+   "confidence": 0.9,
+   "posted_at": "2026-07-22T09:12:25-04:00",
+   "first_seen": "2026-12-29T07:35:25Z",
+   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
+  },
+  {
+   "id": "f16b6f05a14002cf",
+   "title": "Product Management Intern",
+   "company": "Rubrik",
+   "location": "Bangalore",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+   "source": "greenhouse",
+   "role": "Product Management",
+   "city": "Bengaluru",
+   "job_type": "Internship",
+   "min_years": 0,
+   "confidence": 0.9,
+   "posted_at": "2026-11-04T02:36:47-05:00",
+   "first_seen": "2026-12-29T07:35:25Z",
+   "snippet": "Product Management Intern \u2013 Identity Resilience \n About the Team & Role \n The Product Management team at Rubrik drives forward our vision of delivering a market-leading platform that addresses the world\u2019s most critical cyber resilience and data security challenges.\n The Identity "
+  },
   {
    "id": "56b4ca025c25dac4",
    "title": "ECU Mechanics Designer - ADAS",
@@ -95,22 +127,6 @@
    "snippet": "As a division of NIQ, BASES is a market leader in consulting for marketers of new products.\u00a0 Major manufacturers rely on us to evaluate their new product ideas, accurately predict sales and increase the brand\u2019s potential by helping marketers make decisions at critical stages of t"
   },
   {
-   "id": "aaa8f93d77ded32d",
-   "title": "Account Development Representative",
-   "company": "MongoDB",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
-   "source": "greenhouse",
-   "role": "Sales & Business Development",
-   "city": "Delhi NCR",
-   "job_type": "Full-time (fresher / 0-1 yr)",
-   "min_years": 0,
-   "confidence": 0.9,
-   "posted_at": "2026-07-27T07:46:53-04:00",
-   "first_seen": "2026-12-20T05:31:02Z",
-   "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
-  },
-  {
    "id": "8c3f2c630f78b148",
    "title": "Software Engineer (CPD) - Winter Intern",
    "company": "Rubrik",
@@ -157,22 +173,6 @@
    "posted_at": "2026-11-28T09:56:31.140Z",
    "first_seen": "2026-11-29T07:51:46Z",
    "snippet": "Jr. Customer Support\u00a0Analyst will be responsible for maintaining/ enhancing customer relationships, ensuring customer deliverables and queries are turned around efficiently using the proprietary NielsenIQ platforms. The job will focus on customer support through quality of delive"
-  },
-  {
-   "id": "062d7e4d47bf764a",
-   "title": "Analyst II - SIEM/SecOps",
-   "company": "Zeta",
-   "location": "Hyderabad",
-   "url": "https://jobs.lever.co/zeta/38accd53-250f-4e8f-b635-261f31f78b65",
-   "source": "lever",
-   "role": "Security / IT / DevOps",
-   "city": "Hyderabad",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.8,
-   "posted_at": "2026-09-08T11:21:01.675000",
-   "first_seen": "2026-11-25T09:00:32Z",
-   "snippet": "About us:\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to "
   },
   {
    "id": "9d992bccae52fe85",
@@ -771,48 +771,16 @@
    "title": "ServiceNow Platform Support",
    "company": "Pure Storage",
    "location": "Bangalore, India",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330285",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8330275",
    "source": "greenhouse",
    "role": "Security / IT / DevOps",
    "city": "Bengaluru",
    "job_type": "Full-time (1-2 yrs)",
    "min_years": null,
    "confidence": 0.6,
-   "posted_at": "2026-11-03T23:38:21-05:00",
+   "posted_at": "2026-11-03T23:38:36-05:00",
    "first_seen": "2026-11-17T12:04:04Z",
    "snippet": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers"
-  },
-  {
-   "id": "816ce6392edec1f7",
-   "title": "DevSecOps Engineer II",
-   "company": "Zeta",
-   "location": "Hyderabad",
-   "url": "https://jobs.lever.co/zeta/a83bd184-4c9b-42b8-a6d4-7be310774a6a",
-   "source": "lever",
-   "role": "Security / IT / DevOps",
-   "city": "Hyderabad",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.85,
-   "posted_at": "2024-08-19T10:45:52.396000",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "About us:\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to "
-  },
-  {
-   "id": "5bcd700cce1574a6",
-   "title": "Product Security Engineer II",
-   "company": "Zeta",
-   "location": "Hyderabad",
-   "url": "https://jobs.lever.co/zeta/e21ca17d-7bf2-4781-94bb-bcfc8943aae0",
-   "source": "lever",
-   "role": "Security / IT / DevOps",
-   "city": "Hyderabad",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.8,
-   "posted_at": "2026-07-21T11:10:26.543000",
-   "first_seen": "2026-11-17T12:04:04Z",
-   "snippet": "About us:\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to "
   },
   {
    "id": "fe6842db24bab7e2",
@@ -1133,22 +1101,6 @@
    "posted_at": "2026-07-13T05:19:54-04:00",
    "first_seen": "2026-11-15T19:40:51Z",
    "snippet": "Technical Content Specialist \n About the Role: \n We are looking for a tech-savvy Technical Content Specialist to join our global Product Knowledge team. In this role, you will be the backbone of our Help Center operations. You will start by taking ownership of writing and updatin"
-  },
-  {
-   "id": "abaf2fa664691f94",
-   "title": "Technical Support Engineer II",
-   "company": "Zeta",
-   "location": "Bangalore - DD",
-   "url": "https://jobs.lever.co/zeta/095cff54-0a10-40b2-baa7-199c5e03d092",
-   "source": "lever",
-   "role": "Customer Support / Success",
-   "city": "Bengaluru",
-   "job_type": "Full-time (1-2 yrs)",
-   "min_years": 1,
-   "confidence": 0.75,
-   "posted_at": "2026-10-27T03:11:17.514000",
-   "first_seen": "2026-11-15T19:40:51Z",
-   "snippet": "About Us\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to m"
   },
   {
    "id": "afa10e3e6210b538",
