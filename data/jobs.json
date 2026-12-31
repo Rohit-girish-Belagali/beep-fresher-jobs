@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated_at": "2026-12-30T07:03:21Z",
-  "count": 92,
-  "fetched": 409,
-  "after_dedupe": 326,
+  "updated_at": "2026-12-31T07:07:23Z",
+  "count": 91,
+  "fetched": 406,
+  "after_dedupe": 325,
   "boards": 63,
   "cost": {
    "posts": 440,
@@ -15,19 +15,19 @@
  },
  "jobs": [
   {
-   "id": "aaa8f93d77ded32d",
+   "id": "d3e5af87ec77e80a",
    "title": "Account Development Representative",
    "company": "MongoDB",
-   "location": "Gurugram",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318558",
+   "location": "Bengaluru",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=7318466",
    "source": "greenhouse",
    "role": "Sales & Business Development",
-   "city": "Delhi NCR",
+   "city": "Bengaluru",
    "job_type": "Full-time (fresher / 0-1 yr)",
    "min_years": 0,
    "confidence": 0.9,
-   "posted_at": "2026-07-27T07:46:53-04:00",
-   "first_seen": "2026-12-30T07:03:21Z",
+   "posted_at": "2026-07-22T09:12:25-04:00",
+   "first_seen": "2026-12-31T07:07:23Z",
    "snippet": "An Account Development Representative at MongoDB is the starting point for building a serious career in technology sales.\u00a0\n This role is the foundation of our sales organization. You will partner closely with Account Executives to identify new opportunities within strategic accou"
   },
   {
@@ -93,22 +93,6 @@
    "posted_at": "2026-10-27T03:11:17.514000",
    "first_seen": "2026-12-30T07:03:21Z",
    "snippet": "About Us\nBuild the future of banking.\nZeta is a next-generation banking technology company providing cloud-native, fully stackable processing and core banking platforms for issuers. With a focus on scalability, compliance, and innovation, Zeta empowers financial institutions to m"
-  },
-  {
-   "id": "f16b6f05a14002cf",
-   "title": "Product Management Intern",
-   "company": "Rubrik",
-   "location": "Bangalore",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-   "source": "greenhouse",
-   "role": "Product Management",
-   "city": "Bengaluru",
-   "job_type": "Internship",
-   "min_years": 0,
-   "confidence": 0.9,
-   "posted_at": "2026-11-04T02:36:47-05:00",
-   "first_seen": "2026-12-29T07:35:25Z",
-   "snippet": "Product Management Intern \u2013 Identity Resilience \n About the Team & Role \n The Product Management team at Rubrik drives forward our vision of delivering a market-leading platform that addresses the world\u2019s most critical cyber resilience and data security challenges.\n The Identity "
   },
   {
    "id": "56b4ca025c25dac4",
