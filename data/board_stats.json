@@ -5,17 +5,17 @@
   "fresher_candidates": 11
  },
  "greenhouse/mongodb": {
-  "total": 430,
+  "total": 426,
   "india": 83,
   "fresher_candidates": 10
  },
  "greenhouse/okta": {
-  "total": 307,
+  "total": 306,
   "india": 86,
   "fresher_candidates": 4
  },
  "greenhouse/databricks": {
-  "total": 684,
+  "total": 683,
   "india": 47,
   "fresher_candidates": 3
  },
@@ -25,12 +25,12 @@
   "fresher_candidates": 8
  },
  "greenhouse/rubrik": {
-  "total": 235,
+  "total": 239,
   "india": 39,
   "fresher_candidates": 11
  },
  "greenhouse/elastic": {
-  "total": 295,
+  "total": 293,
   "india": 9,
   "fresher_candidates": 3
  },
@@ -45,7 +45,7 @@
   "fresher_candidates": 3
  },
  "greenhouse/toast": {
-  "total": 289,
+  "total": 283,
   "india": 9,
   "fresher_candidates": 1
  },
@@ -85,17 +85,17 @@
   "fresher_candidates": 0
  },
  "greenhouse/gitlab": {
-  "total": 243,
+  "total": 242,
   "india": 17,
   "fresher_candidates": 6
  },
  "greenhouse/netskope": {
-  "total": 127,
+  "total": 126,
   "india": 13,
   "fresher_candidates": 0
  },
  "greenhouse/appsflyer": {
-  "total": 39,
+  "total": 40,
   "india": 3,
   "fresher_candidates": 1
  },
@@ -105,8 +105,8 @@
   "fresher_candidates": 0
  },
  "greenhouse/samsara": {
-  "total": 306,
-  "india": 6,
+  "total": 304,
+  "india": 5,
   "fresher_candidates": 1
  },
  "greenhouse/roblox": {
@@ -115,12 +115,12 @@
   "fresher_candidates": 1
  },
  "greenhouse/fivetran": {
-  "total": 170,
+  "total": 169,
   "india": 15,
   "fresher_candidates": 2
  },
  "greenhouse/newrelic": {
-  "total": 34,
+  "total": 35,
   "india": 5,
   "fresher_candidates": 0
  },
@@ -140,14 +140,14 @@
   "fresher_candidates": 8
  },
  "greenhouse/anthropic": {
-  "total": 735,
+  "total": 736,
   "india": 8,
   "fresher_candidates": 1
  },
  "lever/paytm": {
-  "total": 188,
-  "india": 171,
-  "fresher_candidates": 42
+  "total": 189,
+  "india": 172,
+  "fresher_candidates": 43
  },
  "lever/meesho": {
   "total": 61,
@@ -180,7 +180,7 @@
   "fresher_candidates": 2
  },
  "smartrecruiters/BoschGroup": {
-  "total": 564,
+  "total": 565,
   "india": 491,
   "fresher_candidates": 94
  },
@@ -200,9 +200,9 @@
   "fresher_candidates": 1
  },
  "smartrecruiters/NielsenIQ": {
-  "total": 64,
-  "india": 64,
-  "fresher_candidates": 23
+  "total": 83,
+  "india": 83,
+  "fresher_candidates": 31
  },
  "smartrecruiters/AbbVie": {
   "total": 38,
@@ -210,13 +210,13 @@
   "fresher_candidates": 7
  },
  "workable/apna": {
-  "total": 76,
-  "india": 76,
-  "fresher_candidates": 58
+  "total": 77,
+  "india": 77,
+  "fresher_candidates": 59
  },
  "greenhouse/agoda": {
-  "total": 286,
-  "india": 4,
+  "total": 285,
+  "india": 3,
   "fresher_candidates": 1
  },
  "greenhouse/fastly": {
@@ -230,7 +230,7 @@
   "fresher_candidates": 3
  },
  "greenhouse/logicmonitor": {
-  "total": 31,
+  "total": 30,
   "india": 8,
   "fresher_candidates": 1
  },
@@ -240,7 +240,7 @@
   "fresher_candidates": 4
  },
  "greenhouse/zoominfo": {
-  "total": 69,
+  "total": 71,
   "india": 9,
   "fresher_candidates": 1
  },
@@ -255,12 +255,12 @@
   "fresher_candidates": 1
  },
  "greenhouse/appian": {
-  "total": 155,
-  "india": 12,
+  "total": 151,
+  "india": 11,
   "fresher_candidates": 1
  },
  "greenhouse/jfrog": {
-  "total": 94,
+  "total": 96,
   "india": 13,
   "fresher_candidates": 3
  },
@@ -275,22 +275,22 @@
   "fresher_candidates": 0
  },
  "greenhouse/payoneer": {
-  "total": 104,
+  "total": 103,
   "india": 34,
   "fresher_candidates": 9
  },
  "greenhouse/smartsheet": {
-  "total": 78,
+  "total": 77,
   "india": 27,
   "fresher_candidates": 1
  },
  "greenhouse/commvault": {
-  "total": 53,
+  "total": 51,
   "india": 6,
   "fresher_candidates": 0
  },
  "greenhouse/zuora": {
-  "total": 42,
+  "total": 41,
   "india": 8,
   "fresher_candidates": 0
  },
@@ -300,14 +300,14 @@
   "fresher_candidates": 0
  },
  "lever/coupa": {
-  "total": 38,
+  "total": 37,
   "india": 7,
   "fresher_candidates": 0
  },
  "smartrecruiters/Sutherland": {
-  "total": 70,
-  "india": 69,
-  "fresher_candidates": 22
+  "total": 61,
+  "india": 60,
+  "fresher_candidates": 18
  },
  "smartrecruiters/Endava": {
   "total": 15,
