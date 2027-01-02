@@ -1,6 +1,6 @@
 {
  "greenhouse/stripe": {
-  "total": 717,
+  "total": 716,
   "india": 41,
   "fresher_candidates": 11
  },
@@ -75,7 +75,7 @@
   "fresher_candidates": 4
  },
  "greenhouse/coinbase": {
-  "total": 211,
+  "total": 210,
   "india": 5,
   "fresher_candidates": 0
  },
@@ -85,7 +85,7 @@
   "fresher_candidates": 0
  },
  "greenhouse/gitlab": {
-  "total": 242,
+  "total": 240,
   "india": 17,
   "fresher_candidates": 6
  },
@@ -105,12 +105,12 @@
   "fresher_candidates": 0
  },
  "greenhouse/samsara": {
-  "total": 304,
+  "total": 311,
   "india": 5,
   "fresher_candidates": 1
  },
  "greenhouse/roblox": {
-  "total": 251,
+  "total": 247,
   "india": 17,
   "fresher_candidates": 1
  },
@@ -120,7 +120,7 @@
   "fresher_candidates": 2
  },
  "greenhouse/newrelic": {
-  "total": 35,
+  "total": 34,
   "india": 5,
   "fresher_candidates": 0
  },
@@ -140,7 +140,7 @@
   "fresher_candidates": 8
  },
  "greenhouse/anthropic": {
-  "total": 736,
+  "total": 737,
   "india": 8,
   "fresher_candidates": 1
  },
@@ -285,8 +285,8 @@
   "fresher_candidates": 1
  },
  "greenhouse/commvault": {
-  "total": 51,
-  "india": 6,
+  "total": 50,
+  "india": 5,
   "fresher_candidates": 0
  },
  "greenhouse/zuora": {
